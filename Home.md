@@ -11,5 +11,5 @@ server$ now scale <instance-name>.now.sh sfo 0 0
 ### Client
 
 ```bash
-client$ npm deploy
+client$ npm run deploy
 ```
