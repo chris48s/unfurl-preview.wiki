@@ -1,15 +1,11 @@
-## Deploy commands
-
-### Server
+## Local Dev
 
 ```bash
-server$ now
-server$ now scale <instance-name>.now.sh bru 1 auto
-server$ now scale <instance-name>.now.sh sfo 0 0
+$ now dev
 ```
 
-### Client
+## Deploy
 
 ```bash
-client$ npm run deploy
+$ now --prod
 ```
